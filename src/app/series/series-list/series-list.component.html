@@ -1,0 +1,27 @@
+<div class="container mt-4">
+  <h2>TV Series</h2>
+  <table class="table table-striped table-hover mt-3">
+    <thead class="table-dark">
+      <tr>
+        <th>#</th>
+        <th>Name</th>
+        <th>Channel</th>
+        <th>Seasons</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let s of series">
+        <td>{{ s.id }}</td>
+        <td>{{ s.name }}</td>
+        <td>{{ s.channel }}</td>
+        <td>{{ s.seasons }}</td>
+      </tr>
+      <!-- Fila resumen (Punto 2: promedio de temporadas) -->
+      <tr *ngIf="series.length">
+        <td colspan="4">
+          <strong>Seasons average:</strong> {{ averageSeasons }}
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
